@@ -1,0 +1,17 @@
+Experiment No.,Model,Learning Rate,Layer Freeze (50%),data balancing techniques
+1,FinBERT,2.00E-05,TRUE,oversampling
+2,FinBERT,2.00E-05,TRUE,undersampling
+3,FinBERT,2.00E-05,FALSE,oversampling
+4,FinBERT,2.00E-05,FALSE,undersampling
+5,FinBERT,1.00E-05,TRUE,oversampling
+6,FinBERT,1.00E-05,TRUE,undersampling
+7,FinBERT,1.00E-05,FALSE,oversampling
+8,FinBERT,1.00E-05,FALSE,undersampling
+9,BERT,2.00E-05,TRUE,oversampling
+10,BERT,2.00E-05,TRUE,undersampling
+11,BERT,2.00E-05,FALSE,oversampling
+12,BERT,2.00E-05,FALSE,undersampling
+13,BERT,1.00E-05,TRUE,oversampling
+14,BERT,1.00E-05,TRUE,undersampling
+15,BERT,1.00E-05,FALSE,oversampling
+16,BERT,1.00E-05,FALSE,undersampling
